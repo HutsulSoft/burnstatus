@@ -1,6 +1,8 @@
 # BurnStatus — Claude Code plugin
 
 Shows your Claude Code 5-hour and weekly limits in your Slack status, e.g. `5h ▓░░░░ 4% · wk ▓▓▓▓░ 86%`.
+Website: [burnstatus.uk](https://burnstatus.uk) · what is sent and stored: [burnstatus.uk/privacy](https://burnstatus.uk/privacy).
+
 Without a connection the plugin does nothing. The Slack token never reaches your machine: the plugin only holds its own key and sends four numbers to our Worker, which sets the status.
 
 ## Install
